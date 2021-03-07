@@ -9,7 +9,7 @@
 
 Несколько простых глобальных структур. Нужно для небольшого упрощения работы с SFML
 
-Отдельно стоит выделить [SFMLUp/GUI](https://github.com/Graph-Donte-Crypto/UseFull/wiki/SFMLUp%5СGUI)
+Отдельно стоит выделить [SFMLUp\GUI](https://github.com/Graph-Donte-Crypto/UseFull/wiki/SFMLUp%5CGUI)
 Как попытку реализации внутреннего графического интерфейса через SFML
 
 ## 3.[Utils](https://github.com/Graph-Donte-Crypto/UseFull/wiki/Utils)
