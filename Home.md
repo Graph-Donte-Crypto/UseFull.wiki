@@ -16,12 +16,12 @@
 
 Сборная солянка всяких полезных вещей
 
-Работа с байтами и битами в [Bytes.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/UtilsBytes)
+Работа с байтами и битами в [Bytes.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/Utils%5CBytes)
 
-Довольно полезные концепты в [Concepts.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/UtilsConcepts)
+Довольно полезные концепты в [Concepts.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/Utils%5CConcepts)
 
-Своя собственная реализация Option аля Ok в [Ok.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/UtilsOk)
+Своя собственная реализация Option аля Ok в [Ok.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/Utils%5COk)
 
-Немного функции для работы с рандомом в [Random.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/UtilsRandom)
+Немного функции для работы с рандомом в [Random.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/Utils%5CRandom)
 
-Работа с данными на манер Stream api в [Stream.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/UtilsStream)
+Работа с данными на манер Stream api в [Stream.hpp](https://github.com/Graph-Donte-Crypto/UseFull/wiki/Utils%5CStream)
